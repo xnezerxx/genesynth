@@ -1,0 +1,37 @@
+{
+  "name": "genesynth",
+  "version": "0.1.0",
+  "description": "Evolutionary AST-Based Procedural Sound Breeder — evolve symbolic DSP expression trees in the browser and export zero-dependency JS & 16-bit WAV audio.",
+  "type": "module",
+  "author": "xnezerxx",
+  "license": "MIT",
+  "homepage": "https://xnezerxx.github.io/genesynth/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xnezerxx/genesynth.git"
+  },
+  "keywords": [
+    "synthesizer",
+    "web-audio",
+    "procedural-audio",
+    "genetic-programming",
+    "evolutionary-algorithms",
+    "dsp",
+    "ast",
+    "sound-design",
+    "typescript"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^5.1.2"
+  }
+}
